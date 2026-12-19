@@ -70,6 +70,12 @@ python build.py check
 
 Generated again, the files differ in their timestamps only.
 
+## Found a file that broke your importer?
+
+Tell us with the form [Report a naughty file](../../issues/new?template=naughty-file.yml),
+or send a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) says how; the short version: made-up
+content only, and say what is in the file.
+
 ## License
 
 [CC0 1.0](LICENSE): no rights reserved. Use the files in any test suite, open or closed,

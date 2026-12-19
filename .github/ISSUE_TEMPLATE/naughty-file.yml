@@ -1,0 +1,62 @@
+name: Report a naughty file
+description: A file that broke an importer, or that you expect to.
+labels: ["new file"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! We rebuild every reported file with made-up content, usually in
+        `build.py`, so the collection never holds a file nobody has looked into.
+
+        **A file attached here is public at once**, before anyone has seen it.
+        Attach only files with made-up content. If the problem only shows in a real
+        file, describe it without an attachment and we rebuild it.
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - CSV / TSV
+        - XLSX
+        - XLS
+        - ODS
+        - JSON
+        - XML
+        - SeaTable (.dtable)
+        - Other (name it below)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is in the file
+      description: What makes it tricky, as exactly as you can say it. Which cell, which bytes, which setting.
+      placeholder: Column B holds formulas without a stored result; Excel shows values only because it calculates on opening.
+    validations:
+      required: true
+  - type: textarea
+    id: failure
+    attributes:
+      label: What goes wrong
+      description: Which importer or library, which version, and what it did with the file.
+    validations:
+      required: true
+  - type: textarea
+    id: origin
+    attributes:
+      label: Where such files come from
+      description: The program or system that writes files like this, if you know it.
+  - type: textarea
+    id: file
+    attributes:
+      label: File
+      description: Drag a file with made-up content here, or describe how to make one. No macros, no executable content.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you send
+      options:
+        - label: The attached file, if any, holds no real data about people or companies.
+          required: true
+        - label: I release what I attach under CC0, so it can go into the collection.
+          required: true
