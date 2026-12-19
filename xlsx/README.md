@@ -14,7 +14,7 @@ Written by `build.py readme` from `cases.json`; edit that file.
 
 **Problem:** A formula with a stored result, one whose result is an empty text, and one without a result, side by side. The empty text and the missing result look almost the same in the XML.
 
-**What a careful reader notices:** `B1` stores 6. `C1` is marked `t="str"` and stores an empty text: a result. `D1` stores nothing: no result.
+**What a careful reader notices:** `B2` stores 6. `C2` is marked `t="str"` and stores an empty text: a result. `D2` stores nothing: no result.
 
 **Source:** Written by `build.py`. CC0.
 

@@ -166,13 +166,15 @@ def workbook_files():
     write("xlsx/formula-without-result.xlsx", xlsx_bytes(formula_without_result))
 
     def results(workbook):
-        workbook.active.append([2, "=A1*3", '=IF(A1>0,"","x")', "=A1*4"])
+        sheet = workbook.active
+        sheet.append(["Amount", "Stored", "Empty text", "Missing"])
+        sheet.append([2, "=A2*3", '=IF(A2>0,"","x")', "=A2*4"])
 
     def stored(sheet_xml: bytes) -> bytes:
-        # B1 with its result, C1 with an empty text as its result, as Excel
-        # stores one; D1 stays as a program writes it, without a result.
-        sheet_xml = sheet_xml.replace(b"<f>A1*3</f><v></v>", b"<f>A1*3</f><v>6</v>")
-        return sheet_xml.replace(b'<c r="C1">', b'<c r="C1" t="str">')
+        # B2 with its result, C2 with an empty text as its result, as Excel
+        # stores one; D2 stays as a program writes it, without a result.
+        sheet_xml = sheet_xml.replace(b"<f>A2*3</f><v></v>", b"<f>A2*3</f><v>6</v>")
+        return sheet_xml.replace(b'<c r="C2">', b'<c r="C2" t="str">')
 
     write(
         "xlsx/formula-results-mixed.xlsx",
