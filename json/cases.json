@@ -1,0 +1,14 @@
+[
+  {
+    "file": "nan-and-infinity.json",
+    "problem": "`NaN`, `Infinity` and `-Infinity` as bare words. JSON does not allow them, but JavaScript's and Python's JSON writers can produce them.",
+    "observation": "The file is not valid JSON from the second object on.",
+    "source": "Written by `build.py`. CC0."
+  },
+  {
+    "file": "number-beyond-double.json",
+    "problem": "A number larger than a double can hold.",
+    "observation": "`1e999` is valid JSON; read as a double it is infinite, which no number field can store.",
+    "source": "Written by `build.py`. CC0."
+  }
+]

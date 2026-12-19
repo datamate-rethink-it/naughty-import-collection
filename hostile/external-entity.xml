@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<!DOCTYPE rows [<!ENTITY secret SYSTEM "file:///etc/passwd">]>
+<rows><row><name>&secret;</name></row></rows>

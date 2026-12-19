@@ -1,0 +1,9 @@
+Name,Amount
+a,1.5
+b,#DIV/0!
+c,#N/A
+d,2
+e,#VALUE!
+f,NaN
+g,inf
+h,-Infinity

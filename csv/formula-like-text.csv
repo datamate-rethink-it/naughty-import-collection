@@ -1,0 +1,6 @@
+Name,Value
+link,"=HYPERLINK(""http://example.com"",""click"")"
+plus,+1+1
+minus,-2+3
+at,@SUM(1+1)
+negative number,-5

@@ -1,0 +1,3 @@
+# The files are test data byte for byte: line endings, byte order marks and
+# null characters must arrive as they were written.
+* -text

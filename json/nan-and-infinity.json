@@ -1,0 +1,2 @@
+[{"name": "a", "amount": 1.5}, {"name": "b", "amount": NaN},
+ {"name": "c", "amount": Infinity}, {"name": "d", "amount": -Infinity}]

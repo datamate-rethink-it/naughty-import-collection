@@ -1,0 +1,8 @@
+[
+  {
+    "file": "number-column-with-errors.dtable",
+    "problem": "A SeaTable base whose number columns hold error values as text, as they arrive from an Excel file imported into SeaTable. A plain and a percent column.",
+    "observation": "`content.json` holds `\"#DIV/0!\"` and `\"#N/A\"` as strings in the columns `Amount` and `Discount`, both of type `number`; the rest are numbers. The archive has no assets.",
+    "source": "Written by `build.py`. CC0."
+  }
+]
