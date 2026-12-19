@@ -50,7 +50,9 @@ body:
     id: file
     attributes:
       label: File
-      description: Drag a file with made-up content here, or describe how to make one. No macros, no executable content.
+      description: Drag a file with made-up content here, or describe exactly how to make one, if the problem only shows in a real file. No macros, no executable content.
+    validations:
+      required: true
   - type: checkboxes
     id: terms
     attributes:
